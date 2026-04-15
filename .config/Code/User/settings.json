@@ -64,5 +64,6 @@
     "git.openRepositoryInParentFolders": "never",
     "chat.commandCenter.enabled": false,
     "editor.minimap.enabled": false,
-    "remote.SSH.externalSSH_ASKPASS": true
+    "remote.SSH.externalSSH_ASKPASS": true,
+    "diffEditor.ignoreTrimWhitespace": false
 }

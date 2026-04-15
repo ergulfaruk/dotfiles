@@ -38,7 +38,7 @@ zcomet compinit
 typeset -g POWERLEVEL9K_INSTANT_PROMPT=quiet
 
 # If you come from bash you might have to change your $PATH.
-source $HOME/.path
+export PATH=$HOME/.local/bin:/usr/local/bin:$PATH
 
 HYPHEN_INSENSITIVE="true"
 HISTFILE="$HOME/.config/.zsh_history"
@@ -77,6 +77,7 @@ zstyle ':completion:*:ssh:*:users' hidden true
 
 alias zshconfig="vim ~/.zshrc"
 alias zsh_reload="source $HOME/.zshrc"
+
 
 eval "$(zoxide init zsh)"
 fortune | cowsay

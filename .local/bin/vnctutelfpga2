@@ -1,0 +1,2 @@
+#!/bin/bash
+vncviewer 10.40.34.142:1 -passwd ~/.vnc/tutelfpga_passwd &

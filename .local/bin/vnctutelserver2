@@ -1,0 +1,2 @@
+#!/bin/bash
+vncviewer tutelserver2:87 -passwd $HOME/.vnc/passwd &
